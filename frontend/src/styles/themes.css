@@ -1,0 +1,39 @@
+/* ── Thème Royal (défaut) ───────────────────────────────── */
+.theme-royal {
+  --t-bg1:     #07112A;
+  --t-bg2:     #0D1B3E;
+  --t-accent:  #D4A535;
+  --t-accent2: #EDC869;
+  --t-text:    #F5EFE0;
+  --t-card:    #132040;
+}
+
+/* ── Thème Douceur ──────────────────────────────────────── */
+.theme-douceur {
+  --t-bg1:     #2D0A1E;
+  --t-bg2:     #4A1230;
+  --t-accent:  #F4A7C3;
+  --t-accent2: #F9CDD8;
+  --t-text:    #FFF0F5;
+  --t-card:    #3D1528;
+}
+
+/* ── Thème Énergie ──────────────────────────────────────── */
+.theme-energie {
+  --t-bg1:     #1A0800;
+  --t-bg2:     #2D1200;
+  --t-accent:  #FF6B2B;
+  --t-accent2: #FFD700;
+  --t-text:    #FFF8F0;
+  --t-card:    #2A1005;
+}
+
+/* ── Variables appliquées ───────────────────────────────── */
+[class*="theme-"] {
+  background: linear-gradient(160deg, var(--t-bg1), var(--t-bg2));
+  color: var(--t-text);
+}
+
+.accent-text  { color: var(--t-accent); }
+.accent-bg    { background: var(--t-accent); }
+.accent-border{ border-color: var(--t-accent); }
